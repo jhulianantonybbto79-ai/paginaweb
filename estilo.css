@@ -1,0 +1,171 @@
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    background: #0a0f1c;
+    color: white;
+    font-family: cooper black;
+}
+
+/* MENÚ */
+nav {
+    width: 220px;
+    height: 100vh;
+    background: #050816;
+    border-right: 2px solid #00f0ff;
+    position: fixed;
+    font-family: impact ;
+}
+
+nav ul {
+    list-style: none;
+    padding-top: 30px;
+}
+
+nav ul li {
+    padding: 20px;
+    text-align: center;
+}
+
+nav ul li:hover {
+    background: #00f0ff;
+}
+
+nav a {
+    color: #00f0ff;
+    text-decoration: none;
+}
+
+/* CONTENIDO */
+.contenido {
+    margin-left: 220px;
+    width: 100%;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+    background: #050816;
+    color: #00f0ff;
+}
+
+/* BANNER */
+.banner {
+    background: url('IMAGENES/banner.png') no-repeat center/cover;
+    height: 750px;
+}
+
+/* SECCIONES */
+section {
+    padding: 40px;
+}s
+
+h2 {
+    color: #00f0ff;
+    margin-bottom: 20px;
+}
+
+/* TARJETAS */
+.destacados {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    background: #050816;
+    border: 1px solid #00f0ff;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px #00f0ff;
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 15px;
+}
+
+/* FOOTER */
+footer {
+    background: #050816;
+    text-align: center;
+    padding: 20px;
+}
+
+.redes a {
+    color: #00f0ff;
+    font-size: 25px;
+    margin: 0 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    nav {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .contenido {
+        margin-left: 0;
+    }
+
+    .destacados {
+        flex-direction: column;
+    }
+}
+
+
+.sobre-mi {
+    padding: 60px 20px;
+    background: #0a0f1c;
+}
+
+.sobre-mi h2 {
+    text-align: center;
+    color: #00f0ff;
+    font-size: 35px;
+    margin-bottom: 40px;
+    text-shadow: 0 0 10px #00f0ff;
+}
+
+.contenedor-sobre-mi {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.contenedor-sobre-mi img {
+    width: 250px;
+    border-radius: 15px;
+    border: 2px solid #00f0ff;
+    box-shadow: 0 0 20px #00f0ff;
+}
+
+.texto {
+    color: #ccc;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+
+</style>

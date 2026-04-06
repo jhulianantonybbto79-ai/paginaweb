@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galería Avanzada de Aplicaciones</title>
+
+<link rel="stylesheet" href="css/estilo.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+body {
+  background: #0a0f1c;
+  color: #ccc;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  font-family: cooper black;
+}
+
+header {
+  background: #050816;
+  padding: 20px;
+  text-align: center;
+  color: #00f0ff;
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-shadow: 0 0 10px #00f0ff;
+}
+
+nav {
+    width: 220px;
+    height: 100vh;
+    background: #050816;
+    border-right: 2px solid #00f0ff;
+    position: fixed;
+    font-family: impact ;
+    
+}
+
+nav ul {
+  list-style: none;
+  padding-top: 30px;
+}
+
+nav ul li {
+  margin: 20px 0;
+  text-align: center;
+}
+
+nav ul li a {
+  color: #00f0ff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav ul li a:hover {
+  color: #00ffff;
+}
+
+main {
+  margin-left: 240px;
+  padding: 40px 20px;
+  max-width: 800px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+h2 {
+  color: #00f0ff;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  text-align: center;
+  text-shadow: 0 0 8px #00f0ff;
+}
+
+.galeria-item {
+  text-align: center;
+  background: #050816;
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+  border: 1px solid #00f0ff;
+  box-shadow: 0 0 15px #00f0ff;
+}
+
+.galeria-item img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 15px;
+  border: 2px solid #00f0ff;
+  box-shadow: 0 0 15px #00f0ff;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.galeria-item img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #00ffff;
+}
+
+.galeria-item p {
+  margin-top: 10px;
+  font-size: 1.1rem;
+  color: #ccc;
+  text-align: justify;
+  line-height: 1.6;
+}
+
+/* Responsive para móviles */
+@media (max-width: 768px) {
+  nav {
+    position: relative;
+    width: 100%;
+    height: auto;
+    border-right: none;
+    border-bottom: 2px solid #00f0ff;
+  }
+
+  main {
+    margin-left: 0;
+    padding: 20px;
+  }
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a class="seleccion" href="inicio.html">INICIO</a></li>
+        <li><a class="seleccion" href="sobre.html">SOBRE MI</a></li>
+        <li><a class="seleccion" href="galeria.html">GALERIA</a></li>
+        <li><a class="seleccion" href="contacto.html">CONTACTO</a></li>
+    </ul>
+</nav>
+
+<header>GALERIA DE APLICACIONES</header>
+
+<main>
+  <h2><i class="fas fa-images"></i> MIS APPS RELEVANTES</h2>
+
+  <!-- Google Chrome -->
+  <div class="galeria-item">
+    <img src="IMAGENES/gloglee.avif" alt="Google Chrome">
+    <p>
+      <strong>Google Chrome:</strong> Lanzado en 2008, Chrome es hoy el navegador más usado del mundo con más del 65% de cuota global. Su motor de renderizado, <em>Blink</em>, permite una carga ultra rápida de sitios web, optimización de recursos y compatibilidad avanzada con tecnologías web modernas como WebAssembly y Progressive Web Apps. 
+      Un dato poco conocido es que Chrome mantiene procesos separados para cada pestaña y extensión, lo que mejora la estabilidad pero consume más memoria RAM. Ideal para desarrolladores, permite inspeccionar y depurar código de manera eficiente y cuenta con un amplio ecosistema de extensiones que potencian la productividad.
+    </p>
+  </div>
+
+  <!-- Mozilla Firefox -->
+  <div class="galeria-item">
+    <img src="IMAGENES/mozilla.jpg" alt="Mozilla Firefox">
+    <p>
+      <strong>Mozilla Firefox:</strong> Con enfoque en privacidad y código abierto, Firefox ha sido pionero en tecnologías como <em>WebExtensions</em> y <em>Quantum Engine</em> que mejoran la velocidad y seguridad del navegador. Muchos usuarios desconocen que Firefox bloquea automáticamente trackers de terceros y cookies invasivas, ofreciendo un control superior de la privacidad digital. 
+      Es ampliamente usado por desarrolladores por sus herramientas avanzadas de depuración y soporte para estándares emergentes.
+    </p>
+  </div>
+
+  <!-- WhatsApp -->
+  <div class="galeria-item">
+    <img src="IMAGENES/whatsapp.avif" alt="WhatsApp">
+    <p>
+      <strong>WhatsApp:</strong> La app de mensajería más popular del mundo con más de 2 mil millones de usuarios activos. Su protocolo de cifrado de extremo a extremo asegura que solo los participantes de la conversación puedan leer los mensajes. 
+      Curiosidad: WhatsApp fue fundada por ex empleados de Yahoo! y originalmente solo estaba disponible para iPhone. La compañía fue adquirida por Facebook (Meta) en 2014, transformándose en la app imprescindible para comunicación instantánea en dispositivos móviles y web.
+    </p>
+  </div>
+
+  <!-- Instagram -->
+  <div class="galeria-item">
+    <img src="IMAGENES/ins.jpg" alt="Instagram">
+    <p>
+      <strong>Instagram:</strong> Lanzada en 2010, Instagram revolucionó la forma de compartir contenido visual. Originalmente solo permitía fotos cuadradas con filtros, pero hoy soporta Stories, Reels y compras integradas. 
+      Datos curiosos: la app fue creada por Kevin Systrom y Mike Krieger y adquirida por Facebook en 2012 por 1.000 millones de dólares. Su algoritmo analiza patrones de interacción para mostrar contenido personalizado, haciendo que los creadores puedan optimizar la visibilidad de sus publicaciones.
+    </p>
+  </div>
+
+  <!-- Visual Studio Code -->
+  <div class="galeria-item">
+    <img src="IMAGENES/vs.jpg" alt="VS Code">
+    <p>
+      <strong>Visual Studio Code:</strong> Editor de código gratuito y open source desarrollado por Microsoft, con soporte para múltiples lenguajes, depuración integrada y extensiones infinitas. Es conocido por su velocidad y ligereza, incluso comparado con IDEs más pesados. 
+      Curiosidad: VS Code utiliza <em>Electron</em> para ejecutarse en Windows, macOS y Linux, lo que le permite ser extremadamente flexible sin sacrificar rendimiento. Es la herramienta favorita de millones de programadores por su capacidad de personalización y productividad.
+    </p>
+  </div>
+
+  <!-- Slack -->
+  <div class="galeria-item">
+    <img src="IMAGENES/slack.png" alt="Slack">
+    <p>
+      <strong>Slack:</strong> Plataforma de comunicación y colaboración empresarial, con canales organizados por temas y notificaciones inteligentes. Integraciones con herramientas como GitHub, Google Drive y Trello lo hacen ideal para equipos de desarrollo ágil. 
+      Dato poco conocido: Slack comenzó como un proyecto interno para una empresa de videojuegos llamada Tiny Speck. Su éxito fue tan grande que la empresa pivotó completamente a Slack y hoy es una de las apps más usadas para comunicación corporativa en remoto.
+    </p>
+  </div>
+
+</main>
+
+</body>
+</html>

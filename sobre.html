@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SOBRE MI</title>
+
+<link rel="stylesheet" href="css/estilo.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+<style>
+  body {
+    background: #0a0f1c;
+    color: #ccc;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    font-family: cooper black;
+    color: white;
+  }
+
+  header {
+    background: #050816;
+    padding: 50px;
+    text-align: center;
+    color: #00f0ff;
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-shadow: 0 0 10px #00f0ff;
+  }
+
+  nav {
+    background: #050816;
+    padding: 20px;
+    width: 220px;
+    position: fixed;
+    height: 100vh;
+    border-right: 2px solid #00f0ff;
+    font-family: impact;
+  }
+
+  nav ul {
+    list-style: none;
+    padding-top: 30px;
+  }
+
+  nav ul li {
+    margin: 20px 0;
+    text-align: center;
+  }
+
+  nav ul li a {
+    color: #00f0ff;
+    text-decoration: none;
+    font-weight: 600;
+  }
+
+  nav ul li a:hover {
+    color: #00ffff;
+  }
+
+  main {
+    margin-left: 240px;
+    padding: 40px 20px;
+  }
+
+  h2 {
+    color: #00f0ff;
+    font-size: 2rem;
+    margin-bottom: 15px;
+    text-shadow: 0 0 8px #00f0ff;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .section-text, .equipo {
+    max-width: 900px;
+    margin: 40px auto;  /* CENTRADO */
+    padding: 30px;
+    border-radius: 10px;
+    text-align: justify;
+    box-shadow: 0 0 15px #00f0ff;
+  }
+
+  .section-text {
+    background: #050816;
+    border: 1px solid #00f0ff;
+  }
+
+  .section-text p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #ddd;
+  }
+
+  .section-text img {
+    float: left;
+    width: 300px;
+    margin-right: 20px;
+    filter: drop-shadow(0 0 5px #00f0ff);
+    height: 225px;
+  }
+
+  .equipo {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background: #050816;
+    border: 1px solid #00f0ff;
+  }
+
+  .equipo img {
+    width: 250px;
+    border-radius: 15px;
+    border: 2px solid #00f0ff;
+    box-shadow: 0 0 20px #00f0ff;
+  }
+
+  .equipo .descripcion {
+    margin: 0 auto;  /* CENTRADO */
+    font-size: 1.1rem;
+    color: #ccc;
+    line-height: 1.6;
+  }
+
+  /* Responsive para móviles */
+  @media (max-width: 768px) {
+    nav {
+      position: relative;
+      width: 100%;
+      height: auto;
+      border-right: none;
+      border-bottom: 2px solid #00f0ff;
+    }
+
+    main {
+      margin-left: 0;
+      padding: 20px;
+    }
+
+    .equipo {
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .equipo img {
+      width: 200px;
+    }
+
+    .section-text img {
+      float: none;
+      display: block;
+      margin: 0 auto 15px auto;
+    }
+
+    h2 {
+      justify-content: center;
+    }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a class="seleccion" href="inicio.html">INICIO</a></li>
+        <li><a class="seleccion" href="sobre.html">SOBRE MI</a></li>
+        <li><a class="seleccion" href="galeria.html">GALERIA</a></li>
+        <li><a class="seleccion" href="contacto.html">CONTACTO</a></li>
+    </ul>
+</nav>
+
+<div class="contenido">
+
+
+<CENTER><h1><header>SOBRE MI</header></h1></CENTER>
+
+<main>
+
+  <!-- Sección Misión -->
+  <section class="section-text">
+    <h2><i class="fas fa-bullseye"></i> Misión</h2>
+    <img src="IMAGENES/m.jpg" alt="Icono Misión" />
+    <p>
+      Nuestra misión es crear soluciones digitales innovadoras que impulsen el crecimiento
+      y la transformación tecnológica de nuestros clientes. Nos enfocamos en la calidad,
+      la creatividad y la satisfacción total, ofreciendo servicios personalizados y eficientes.
+      Cada proyecto que desarrollamos busca combinar funcionalidad con un diseño atractivo
+      y moderno, asegurando que los usuarios disfruten de una experiencia única e intuitiva.
+    </p>
+  </section>
+
+  <!-- Sección Visión -->
+  <section class="section-text">
+    <h2><i class="fas fa-eye"></i> Visión</h2>
+    <img src="IMAGENES/v.jpg" alt="Icono Visión" />
+    <p>
+      Nuestra visión es ser reconocidos como líderes en desarrollo web y diseño creativo
+      a nivel nacional e internacional. Buscamos inspirar a futuras generaciones de desarrolladores
+      y diseñadores, fomentando la innovación y la inclusión digital. Aspiramos a ser un referente
+      en el uso de tecnologías emergentes, creando soluciones que no solo cumplan objetivos
+      técnicos, sino que también transformen la forma en que las personas interactúan con la tecnología.
+    </p>
+  </section>
+
+  <!-- Sección Sobre mí / Equipo -->
+  <section class="equipo">
+    <img src="IMAGENES/yo.jpeg" alt="Foto de [Tu Nombre]" />
+    <div class="descripcion">
+      <h2><i class="fas fa-users"></i> Sobre mí</h2>
+      <p>
+        Hola, soy Jhulian Antony Perez Condori, un apasionado estudiante y desarrollador web, enfocado en transformar ideas en experiencias digitales únicas.
+        Mi interés por la tecnología comenzó desde joven, y a lo largo de los años he adquirido habilidades en HTML5, CSS3, JavaScript y diseño UX/UI.
+      </p>
+      <p>
+        Me especializo en crear sitios web modernos, funcionales y visualmente atractivos que brinden una experiencia intuitiva al usuario.
+        Además de mis habilidades técnicas, valoro la creatividad, el trabajo en equipo y la resolución de problemas, siempre buscando aprender y compartir conocimiento.
+      </p>
+      <p>
+        Soy perseverante, curioso y motivado, siempre dispuesto a enfrentar nuevos desafíos y encontrar soluciones innovadoras.
+        Actualmente trabajo en proyectos personales y colaborativos, aplicando las mejores prácticas en desarrollo web y diseño digital.
+      </p>
+      <p>
+        Gracias por visitar mi página. Si quieres conocer más sobre mis proyectos o colaborar, no dudes en ponerte en contacto conmigo.
+        Estoy siempre abierto a nuevas oportunidades que me permitan crecer profesionalmente y aportar con mi talento.
+      </p>
+    </div>
+  </section>
+
+</main>
+
+</body>
+</html>
